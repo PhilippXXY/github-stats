@@ -134,19 +134,19 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #DA5B0B; 
-  width: 78.775%;
+  width: 78.761%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 17.781%;
+  width: 17.778%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
   width: 1.785%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.386%;
+  width: 0.385%;
 " class="progress-item"></span><span style="
   background-color: #ff5a03; 
-  width: 0.350%;
+  width: 0.367%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
   width: 0.302%;
@@ -197,7 +197,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Jupyter Notebook</span>
-  <span class="percent">78.78%</span>
+  <span class="percent">78.76%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -261,7 +261,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Astro</span>
-  <span class="percent">0.35%</span>
+  <span class="percent">0.37%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
